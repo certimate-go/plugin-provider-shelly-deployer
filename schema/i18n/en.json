@@ -1,0 +1,9 @@
+{
+  "plugin.shelly.displayName": "Shelly",
+  "plugin.shelly.description": "Install an HTTPS server certificate on a Shelly Gen3 or newer device running firmware 2.0.0 or newer.",
+  "plugin.shelly.access.serverUrl": "Server URL",
+  "plugin.shelly.access.username": "Username",
+  "plugin.shelly.access.password": "Password (when authentication is enabled)",
+  "plugin.shelly.access.allowInsecureConnections": "Skip TLS verification",
+  "plugin.shelly.deploy.reboot": "Reboot after uploading"
+}

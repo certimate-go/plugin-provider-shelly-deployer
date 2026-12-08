@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "shelly",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "reboot",
+        "valueType": "switch",
+        "labelKey": "plugin.shelly.deploy.reboot",
+        "default": true
+      }
+    ]
+  }
+}
