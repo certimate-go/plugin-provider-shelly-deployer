@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "shelly",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.shelly.access.serverUrl",
+        "required": true,
+        "inputType": "url"
+      },
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.shelly.access.username",
+        "default": "admin"
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.shelly.access.password",
+        "secret": true
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "labelKey": "plugin.shelly.access.allowInsecureConnections"
+      }
+    ]
+  }
+}

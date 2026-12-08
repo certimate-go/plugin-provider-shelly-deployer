@@ -1,0 +1,16 @@
+{
+  "provider_type": "shelly",
+  "access_provider_type": "shelly",
+  "binary": "shelly.exe",
+  "capability": "deploy",
+  "category": "other",
+  "display_name_key": "plugin.shelly.displayName",
+  "description": "Install an HTTPS server certificate on a Shelly Gen3 or newer device running firmware 2.0.0 or newer.",
+  "icon": "shelly.svg",
+  "priority": 100,
+  "protocol_version": 4,
+  "usages": [
+    "hosting"
+  ],
+  "version": "0.1.0"
+}

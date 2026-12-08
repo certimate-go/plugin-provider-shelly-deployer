@@ -1,0 +1,9 @@
+{
+  "plugin.shelly.displayName": "Shelly",
+  "plugin.shelly.description": "为运行 2.0.0 或更新固件的 Shelly Gen3 及更新设备安装 HTTPS 服务端证书。",
+  "plugin.shelly.access.serverUrl": "服务地址",
+  "plugin.shelly.access.username": "用户名",
+  "plugin.shelly.access.password": "密码（设备启用认证时填写）",
+  "plugin.shelly.access.allowInsecureConnections": "跳过 TLS 证书校验",
+  "plugin.shelly.deploy.reboot": "上传后重启"
+}
